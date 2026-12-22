@@ -25,7 +25,7 @@ Example: [MurmurHash3](#MurmurHash3) | [HighAccuracyGauge](#HighAccuracyGauge)
 ***
 # English
 
-MurmurHash3 for Delphi
+## MurmurHash3 for Delphi
 
 This library performs high-speed hashing to convert data into 4-byte or 16-byte hash values, making it ideal for generating IDs used in data sorting.
 
@@ -64,7 +64,7 @@ end;
 ## record
 TMurmurHash3_32bit_x86、TMurmurHash3_128bit_x86、TMurmurHash3_128bit_x64
 ```delphi
-procedure TForm1.Buttin1Click(Sender: TObject);
+procedure TForm1.Button1Click(Sender: TObject);
 const
   s: AnsiString = 'test';
 var
